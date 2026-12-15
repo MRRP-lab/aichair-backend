@@ -3,6 +3,7 @@
 
 # python
 .venv/
+venv/
 __pycache__/
 
 # macOS
